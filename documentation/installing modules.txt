@@ -1,0 +1,12 @@
+
+
+TO INSTALL THE REQUIRED MODULES, USE THE FOLLOWING COMMANDS
+
+update pip:-
+    python -m pip install –upgrade pip wheel setuptools
+
+install sql connector:-
+    pip install mysql-connector-python
+
+install pygame:-
+    pip install pygame

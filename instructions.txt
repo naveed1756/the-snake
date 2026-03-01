@@ -1,0 +1,19 @@
+
+-----------------------------------------------GUIDE TO RUN THE GAME------------------------------------------------------
+
+before running the program install the following :-
+
+    python 3.x
+    pygame (module)
+    mysql-connector (module)
+
+    see in "documentation" folder "installing modules.txt" file to know how to install the specified modules
+
+after installing the required modules, in the "documentation" folder see "mysql setup.txt" file and do as instructed to create
+a database and the needed tables
+
+now, open the "lib" folder and find "database_managing.py" file.
+In that file, change the "DBUSER" variable to the user name of the mysql installed in your system, and change the
+"DBPASSWD" variable to your password
+
+after everything is done, in the "documents" folder, run the "main.py" file to start the game

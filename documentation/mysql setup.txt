@@ -1,0 +1,17 @@
+
+(make sure mysql is properly installed and set in your system)
+use mysql shell or type this command in your system's command prompt to start using mysql
+    mysql -u <username> -p
+(replace it with your user name)
+
+
+
+1. create a database
+
+    mysql> CREATE DATABASE game_testing;
+
+
+2. create tables
+
+    mysql> create table user_list (user_id int, user_name varchar(25), password varchar(16));
+    mysql> create table highscore_list (user_id int, highscore int);
